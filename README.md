@@ -20,7 +20,7 @@
 
 ## 🌱 Currently
 
-- 🐍 Python Module 05bis of the 42 curriculum
+- 🐍 Python Module 06bis of the 42 curriculum
 - 🧠 Focus: clean, typed, readable Python (`flake8`, `mypy`), leak-free C (Valgrind) and algorithmic thinking
 - 🔜 Next up: A-Maze-ing and Born2beroot
 
