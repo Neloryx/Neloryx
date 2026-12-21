@@ -27,27 +27,39 @@
 
 ## 📌 42 projects
 
-### Circle 0 · Foundations
+<details>
+<summary><b>Circle 0 · Foundations</b></summary>
+<br>
 
 | Project | What it does | Skills | Score |
 |---|---|---|:---:|
-| [**Libft**](https://github.com/Neloryx/libft) | Reimplementation of `libc` + extra utilities | Pointers, memory, linked lists | ✅ 100/100 |
+| <a href="https://github.com/Neloryx/libft"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_0/svg/libft.svg" width="140" alt="Libft"/></a> | Reimplementation of `libc` + extra utilities | Pointers, memory, linked lists | ✅ 100/100 |
 
-### Circle 1 · C systems programming
+</details>
+
+<details>
+<summary><b>Circle 1 · C systems programming</b></summary>
+<br>
 
 | Project | What it does | Skills | Score |
 |---|---|---|:---:|
-| [**ft_printf**](https://github.com/Neloryx/ft_printf) | Custom `printf` (`cspdiuxX%`) | Variadic functions, formatting | ✅ 100/100 |
-| [**get_next_line**](https://github.com/Neloryx/get_next_line) | Reads a file descriptor line by line | Static buffers, multi-fd (bonus) | ✅ 125/100 |
-| [**push_swap**](https://github.com/Neloryx/push_swap) | Sorts a stack with a minimal number of operations *(team project)* | Algorithms, complexity | ✅ 100/100 |
+| <a href="https://github.com/Neloryx/ft_printf"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_1/svg/ft_printf.svg" width="140" alt="ft_printf"/></a> | Custom `printf` (`cspdiuxX%`) | Variadic functions, formatting | ✅ 100/100 |
+| <a href="https://github.com/Neloryx/get_next_line"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_1/svg/get_next_line-bonus.svg" width="140" alt="get_next_line"/></a> | Reads a file descriptor line by line | Static buffers, multi-fd (bonus) | ✅ 125/100 |
+| <a href="https://github.com/Neloryx/push_swap"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_1/svg/push_swap.svg" width="140" alt="push_swap"/></a> | Sorts a stack with a minimal number of operations *(team project)* | Algorithms, complexity | ✅ 100/100 |
 
-### Circle 2 · Python & systems
+</details>
+
+<details open>
+<summary><b>Circle 2 · Python & systems</b></summary>
+<br>
 
 | Project | What it does | Skills | Status |
 |---|---|---|:---:|
 | [**Python Modules**](https://github.com/Neloryx/Python_Module00) | Series of modules going from Python basics to more advanced concepts | Collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 06bis |
 | **A-Maze-ing** | Maze generator and solver | Algorithms, graph traversal, Python | ⏳ Coming soon |
 | **Born2beroot** | Secure Linux server set up in a virtual machine | System administration, SSH, firewall, users & permissions | ⏳ Coming soon |
+
+</details>
 
 ## 📫 Let's connect
 
