@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  Student at <a href="https://42.fr">42</a> · C & systems programming · now deep into Python<br>
-  I like understanding how things work under the hood.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=4A9CC7&center=true&vCenter=true&width=600&lines=Student+at+42;C+%26+systems+programming;Now+deep+into+Python;I+like+understanding+how+things+work" alt="Student at 42, C and systems programming, now deep into Python" />
 </p>
 
 <p align="center">
