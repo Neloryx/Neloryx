@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=4A9CC7&center=true&vCenter=true&width=600&lines=Student+at+42;C+%26+systems+programming;Now+deep+into+Python;I+like+understanding+how+things+work" alt="Student at 42, C and systems programming, now deep into Python" />
+  Student at <a href="https://42.fr">42</a> · C & systems programming · now deep into Python<br>
+  I like understanding how things work under the hood.
 </p>
 
 <p align="center">
@@ -20,7 +21,7 @@
 
 ## 🌱 Currently
 
-- 🐍 Python Module 06bis of the 42 curriculum
+- 🐍 Python Module 05bis of the 42 curriculum
 - 🧠 Focus: clean, typed, readable Python (`flake8`, `mypy`), leak-free C (Valgrind) and algorithmic thinking
 - 🔜 Next up: A-Maze-ing and Born2beroot
 
@@ -54,9 +55,9 @@
 
 | Project | What it does | Skills | Status |
 |---|---|---|:---:|
-| [**Python Modules**](https://github.com/Neloryx/Python_Module00) | Series of modules going from Python basics to more advanced concepts | Collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 06bis |
-| **A-Maze-ing** | Maze generator and solver | Algorithms, graph traversal, Python | ⏳ Coming soon |
-| **Born2beroot** | Secure Linux server set up in a virtual machine | System administration, SSH, firewall, users & permissions | ⏳ Coming soon |
+| <a href="https://github.com/Neloryx/Python_Modules"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/python_modules.svg" width="140" alt="Python Modules"/></a> | Series of modules going from Python basics to more advanced concepts | Collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 06bis |
+| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/a-maze-ing.svg" width="140" alt="A-Maze-ing"/></picture> | Maze generator and solver | Algorithms, graph traversal, Python | ⏳ Coming soon |
+| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/born2beroot.svg" width="140" alt="Born2beroot"/></picture> | Secure Linux server set up in a virtual machine | System administration, SSH, firewall, users & permissions | ⏳ Coming soon |
 
 </details>
 
