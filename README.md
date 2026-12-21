@@ -45,7 +45,7 @@
 
 | Project | What it does | Skills | Status |
 |---|---|---|:---:|
-| [**Python Modules**](https://github.com/Neloryx/Python_Module00) | Series of modules going from Python basics to more advanced concepts | Collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 05bis |
+| [**Python Modules**](https://github.com/Neloryx/Python_Module00) | Series of modules going from Python basics to more advanced concepts | Collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 06bis |
 | **A-Maze-ing** | Maze generator and solver | Algorithms, graph traversal, Python | ⏳ Coming soon |
 | **Born2beroot** | Secure Linux server set up in a virtual machine | System administration, SSH, firewall, users & permissions | ⏳ Coming soon |
 
