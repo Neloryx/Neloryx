@@ -20,9 +20,9 @@
 
 ## 🌱 Currently
 
-- 🐍 Python Module 05bis of the 42 curriculum
+- 🧩 Working on A-Maze-ing: a maze generator and solver in Python
 - 🧠 Focus: clean, typed, readable Python (`flake8`, `mypy`), leak-free C (Valgrind) and algorithmic thinking
-- 🔜 Next up: A-Maze-ing and Born2beroot
+- 🔜 Next up: Born2beroot
 
 ## 📌 42 projects
 
@@ -54,9 +54,9 @@
 
 | Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | Skills | Status |
 |---|---|---|:---:|
-| <a href="https://github.com/Neloryx/Python_Modules"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/python_modules.svg" width="160" alt="Python Modules"/></a> | Series of modules going from Python basics to OOP, data structures and project tooling | OOP, abstract classes, collections & generators, packages, `venv`, `pip`, Poetry, typing, `flake8`, `mypy` | 🚧 Module 06bis |
-| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/a-maze-ing.svg" width="160" alt="A-Maze-ing"/></picture> | Maze generator and solver written in Python | Algorithms, graph traversal, randomness, Python | ⏳ Coming soon |
-| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/born2beroot.svg" width="160" alt="Born2beroot"/></picture> | Secure Linux server set up from scratch in a virtual machine | System administration, SSH, firewall, users & permissions | ⏳ Coming soon |
+| <a href="https://github.com/Neloryx/Python_Modules"><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/python_modules.svg" width="160" alt="Python Modules"/></a> | Series of modules going from Python basics to OOP, design patterns and data validation | OOP, abstract classes & protocols, design patterns, exceptions, file I/O, collections & generators, packages, `venv`, `pip`, Poetry, Pydantic, typing, `flake8`, `mypy` | ✅ 100/100 |
+| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/a-maze-ing.svg" width="160" alt="A-Maze-ing"/></picture> | Maze generator and solver written in Python | Algorithms, graph traversal, randomness, Python | 🚧 Under work |
+| <picture><img src="https://raw.githubusercontent.com/SaraFreitas-dev/42_School_Badges/main/Badges/Milestone_2/svg/born2beroot.svg" width="160" alt="Born2beroot"/></picture> | Secure Linux server set up from scratch in a virtual machine | System administration, SSH, firewall, users & permissions | 🚧 Under work |
 
 </details>
 
